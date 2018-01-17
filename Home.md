@@ -1,1 +1,1 @@
-<body style = "background: black"> test </body>
+<body bgcolor = "#000000"> test </body>
